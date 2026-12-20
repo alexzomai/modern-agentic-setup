@@ -46,4 +46,4 @@ MCP-серверы: `chrome-devtools` (браузер), `context7` (докуме
 
 ## Лицензия
 
-[MIT](LICENSE)
+[MITNC-1.0](LICENSE)
